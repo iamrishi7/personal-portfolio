@@ -81,7 +81,7 @@ export function Workflow() {
           <p className="font-mono text-[11px] tracking-widest text-muted-foreground uppercase">
             § 03 · How I work
           </p>
-          <h2 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-balance md:text-7xl">
+          <h2 className="mt-4 font-display text-5xl leading-[0.95] tracking-tight text-balance md:text-7xl">
             Claude Code writes the code.{" "}
             <em className="text-primary">I own what ships.</em>
           </h2>
@@ -117,7 +117,7 @@ export function Workflow() {
                 </span>
               </div>
               <div className="flex flex-col gap-3">
-                <h3 className="font-serif text-4xl leading-none transition-colors duration-500 group-data-[state=active]:text-primary group-data-[state=active]:italic">
+                <h3 className="font-display text-4xl leading-none transition-colors duration-500 group-data-[state=active]:text-primary">
                   {w.step}
                 </h3>
                 <p className="text-sm text-muted-foreground">{w.body}</p>

@@ -83,7 +83,7 @@ export function Stack() {
           <p className="font-mono text-[11px] tracking-widest text-muted-foreground uppercase">
             § 01 · Stack
           </p>
-          <h2 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-balance md:text-7xl">
+          <h2 className="mt-4 font-display text-5xl leading-[0.95] tracking-tight text-balance md:text-7xl">
             One request, <em className="text-primary">five</em> layers.
           </h2>
           <p className="mt-6 max-w-sm text-muted-foreground">
@@ -116,8 +116,8 @@ export function Stack() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div className="flex flex-col gap-3">
-                    <h3 className="flex items-center gap-3 font-serif text-3xl leading-none transition-colors duration-500 group-data-[state=active]:text-primary group-data-[state=active]:italic md:text-3xl">
-                      <span className="flex size-9 items-center justify-center rounded-lg border border-border bg-background text-muted-foreground not-italic transition-colors duration-500 group-data-[state=active]:border-primary group-data-[state=active]:bg-primary group-data-[state=active]:text-primary-foreground">
+                    <h3 className="flex items-center gap-3 font-display text-3xl leading-none transition-colors duration-500 group-data-[state=active]:text-primary md:text-3xl">
+                      <span className="flex size-9 items-center justify-center rounded-lg border border-border bg-background text-muted-foreground transition-colors duration-500 group-data-[state=active]:border-primary group-data-[state=active]:bg-primary group-data-[state=active]:text-primary-foreground">
                         <LayerIcon className="size-4" />
                       </span>
                       {layer.label}

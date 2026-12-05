@@ -83,7 +83,7 @@ export function Contact() {
           § 05 · Contact
         </p>
 
-        <h2 className="contact-title mt-6 font-serif text-[clamp(3rem,9vw,8.5rem)] leading-[0.92] tracking-tight text-balance">
+        <h2 className="contact-title mt-6 font-display text-[clamp(3rem,9vw,8.5rem)] leading-[0.92] tracking-tight text-balance">
           Got money moving through it?{" "}
           <em className="text-primary">Let&apos;s talk.</em>
         </h2>
@@ -120,7 +120,7 @@ export function Contact() {
                       <SocialIcon className="size-4.5" />
                     </span>
                     <span className="flex min-w-0 flex-col gap-1">
-                      <span className="font-serif text-3xl leading-none transition-colors group-hover:text-primary">
+                      <span className="font-display text-3xl leading-none transition-colors group-hover:text-primary">
                         {s.label}
                       </span>
                       <span className="truncate font-mono text-xs text-muted-foreground">

@@ -1,6 +1,6 @@
 "use client"
 
-import { useCallback, useRef } from "react"
+import { useRef } from "react"
 
 import { CalendarIcon, CodeXmlIcon, MapPinIcon } from "lucide-react"
 
@@ -11,17 +11,6 @@ import { profile } from "@/lib/data"
 export function Hero() {
   const root = useRef<HTMLElement>(null)
   const progress = useRef(0)
-  const counter = useRef<HTMLSpanElement>(null)
-  const commits = useRef(0)
-
-  const onCommit = useCallback(() => {
-    commits.current += 1
-    if (counter.current) {
-      counter.current.textContent = commits.current
-        .toLocaleString("en-IN")
-        .padStart(5, "0")
-    }
-  }, [])
 
   useGSAP(
     () => {
@@ -76,7 +65,6 @@ export function Hero() {
     >
       <LedgerField
         progress={progress}
-        onCommit={onCommit}
         className="absolute inset-0 [&>canvas]:size-full"
       />
 
@@ -87,20 +75,7 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-background to-transparent" />
 
       <div className="hero-copy pointer-events-none relative mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-10 md:px-10 md:pb-14">
-        <div className="hero-fade mb-6 flex items-center gap-3 font-mono text-[11px] tracking-widest text-muted-foreground uppercase">
-          <span className="relative flex size-2">
-            <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-60" />
-            <span className="relative inline-flex size-2 rounded-full bg-primary" />
-          </span>
-          <span>
-            Commits observed{" "}
-            <span ref={counter} className="text-foreground tabular-nums">
-              00000
-            </span>
-          </span>
-        </div>
-
-        <h1 className="hero-name font-serif text-[clamp(4.5rem,17vw,15rem)] leading-[0.82] tracking-[-0.03em] text-foreground">
+        <h1 className="hero-name font-display text-[clamp(4rem,14vw,13rem)] leading-[0.85] tracking-[-0.02em] text-foreground">
           Rishi <em className="text-primary">Kumar</em>
         </h1>
 

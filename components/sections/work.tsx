@@ -57,11 +57,11 @@ export function Work() {
           <p className="font-mono text-[11px] tracking-widest text-muted-foreground uppercase">
             § 04 · Selected work
           </p>
-          <h2 className="mt-4 font-serif text-5xl leading-none tracking-tight md:text-7xl">
+          <h2 className="mt-4 font-display text-5xl leading-none tracking-tight md:text-7xl">
             Things I&apos;ve <em className="text-primary">built</em>.
           </h2>
         </div>
-        <span className="font-serif text-6xl text-muted-foreground/40 md:text-8xl">
+        <span className="font-display text-6xl text-muted-foreground/40 md:text-8xl">
           {String(work.length).padStart(2, "0")}
         </span>
       </div>
@@ -83,7 +83,7 @@ export function Work() {
                   <span className="font-mono text-xs text-muted-foreground md:col-span-2">
                     {item.year}
                   </span>
-                  <span className="font-serif text-3xl leading-none font-normal transition-[translate,color] duration-500 ease-out group-hover/row:translate-x-2 group-hover/row:text-primary group-aria-expanded/row:text-primary md:col-span-6 md:text-5xl">
+                  <span className="font-display text-3xl leading-none transition-[translate,color] duration-500 ease-out group-hover/row:translate-x-2 group-hover/row:text-primary group-aria-expanded/row:text-primary md:col-span-6 md:text-5xl">
                     {item.title}
                   </span>
                   <span className="flex items-center gap-2 text-sm font-normal text-muted-foreground md:col-span-4 md:justify-end">
