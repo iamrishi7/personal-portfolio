@@ -128,7 +128,7 @@ export function Principles() {
         § 02 · What I care about
       </p>
 
-      <p className="statement mt-8 max-w-5xl font-serif text-4xl leading-[1.08] tracking-tight text-balance md:text-6xl">
+      <p className="statement mt-8 max-w-5xl font-display text-4xl leading-[1.08] tracking-tight text-balance md:text-6xl">
         The interesting part of a payment system is everything that happens when{" "}
         <em className="text-primary">two requests arrive at once</em>, a webhook
         shows up twice, or a deploy lands mid-transaction. That is where I spend

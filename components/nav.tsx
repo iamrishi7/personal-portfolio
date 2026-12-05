@@ -21,7 +21,7 @@ export function Nav() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-10">
         <a
           href="#top"
-          className="font-serif text-2xl leading-none text-foreground"
+          className="font-display text-2xl leading-none text-foreground"
           aria-label="Back to top"
         >
           R<em className="text-primary">k</em>
